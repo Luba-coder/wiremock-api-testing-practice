@@ -1,0 +1,14 @@
+{
+  "id" : "75ed1a98-6fca-419d-a821-98586c41975f",
+  "request" : {
+    "url" : "/api/connection-reset",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 200,
+    "fault" : "CONNECTION_RESET_BY_PEER"
+  },
+  "uuid" : "75ed1a98-6fca-419d-a821-98586c41975f",
+  "persistent" : true,
+  "insertionIndex" : 8
+}

@@ -1,0 +1,24 @@
+{
+  "id" : "ec4875e1-bd2f-46ff-9e05-202dd3948289",
+  "request" : {
+    "url" : "/api/voice/complaints/5001",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 200,
+    "jsonBody" : {
+      "complaint_id" : 5001,
+      "status" : "completed",
+      "ticket_id" : 9001
+    },
+    "headers" : {
+      "Content-Type" : "application/json"
+    }
+  },
+  "uuid" : "ec4875e1-bd2f-46ff-9e05-202dd3948289",
+  "persistent" : true,
+  "scenarioName" : "VoiceClientProcessing",
+  "requiredScenarioState" : "PROCESSING",
+  "newScenarioState" : "COMPLETED",
+  "insertionIndex" : 11
+}

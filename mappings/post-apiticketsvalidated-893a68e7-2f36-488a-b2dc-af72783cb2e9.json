@@ -1,0 +1,24 @@
+{
+  "id" : "893a68e7-2f36-488a-b2dc-af72783cb2e9",
+  "request" : {
+    "url" : "/api/tickets/validated",
+    "method" : "POST",
+    "bodyPatterns" : [ {
+      "matchesJsonPath" : "$.subject"
+    } ]
+  },
+  "response" : {
+    "status" : 201,
+    "jsonBody" : {
+      "ticket_id" : 2001,
+      "status" : "created"
+    },
+    "headers" : {
+      "Content-Type" : "application/json"
+    }
+  },
+  "uuid" : "893a68e7-2f36-488a-b2dc-af72783cb2e9",
+  "persistent" : true,
+  "priority" : 2,
+  "insertionIndex" : 4
+}

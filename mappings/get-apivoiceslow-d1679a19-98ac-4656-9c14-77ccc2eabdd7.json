@@ -1,0 +1,17 @@
+{
+  "id" : "d1679a19-98ac-4656-9c14-77ccc2eabdd7",
+  "request" : {
+    "url" : "/api/voice/slow",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 200,
+    "jsonBody" : {
+      "status" : "success"
+    },
+    "fixedDelayMilliseconds" : 5000
+  },
+  "uuid" : "d1679a19-98ac-4656-9c14-77ccc2eabdd7",
+  "persistent" : true,
+  "insertionIndex" : 15
+}

@@ -1,0 +1,20 @@
+{
+  "id" : "4fe9cb18-9338-4387-8031-5ac02a8ce65b",
+  "request" : {
+    "url" : "/api/tickets/invalid",
+    "method" : "POST"
+  },
+  "response" : {
+    "status" : 400,
+    "jsonBody" : {
+      "error" : "VALIDATION_ERROR",
+      "message" : "Required field subject is missing"
+    },
+    "headers" : {
+      "Content-Type" : "application/json"
+    }
+  },
+  "uuid" : "4fe9cb18-9338-4387-8031-5ac02a8ce65b",
+  "persistent" : true,
+  "insertionIndex" : 14
+}

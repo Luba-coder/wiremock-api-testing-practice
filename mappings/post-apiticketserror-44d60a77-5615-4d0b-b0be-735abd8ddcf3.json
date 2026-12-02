@@ -1,0 +1,20 @@
+{
+  "id" : "44d60a77-5615-4d0b-b0be-735abd8ddcf3",
+  "request" : {
+    "url" : "/api/tickets/error",
+    "method" : "POST"
+  },
+  "response" : {
+    "status" : 500,
+    "jsonBody" : {
+      "error" : "INTERNAL_SERVER_ERROR",
+      "message" : "Ticket service is unavailable"
+    },
+    "headers" : {
+      "Content-Type" : "application/json"
+    }
+  },
+  "uuid" : "44d60a77-5615-4d0b-b0be-735abd8ddcf3",
+  "persistent" : true,
+  "insertionIndex" : 13
+}

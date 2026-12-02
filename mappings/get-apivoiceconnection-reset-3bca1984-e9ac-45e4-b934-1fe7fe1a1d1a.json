@@ -1,0 +1,14 @@
+{
+  "id" : "3bca1984-e9ac-45e4-b934-1fe7fe1a1d1a",
+  "request" : {
+    "url" : "/api/voice/connection-reset",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 200,
+    "fault" : "CONNECTION_RESET_BY_PEER"
+  },
+  "uuid" : "3bca1984-e9ac-45e4-b934-1fe7fe1a1d1a",
+  "persistent" : true,
+  "insertionIndex" : 16
+}

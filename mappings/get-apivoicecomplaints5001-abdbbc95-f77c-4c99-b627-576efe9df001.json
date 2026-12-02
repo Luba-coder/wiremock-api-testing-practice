@@ -1,0 +1,22 @@
+{
+  "id" : "abdbbc95-f77c-4c99-b627-576efe9df001",
+  "request" : {
+    "url" : "/api/voice/complaints/5001",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 409,
+    "jsonBody" : {
+      "error" : "PROCESSING_NOT_STARTED",
+      "message" : "Complaint processing has not started yet"
+    },
+    "headers" : {
+      "Content-Type" : "application/json"
+    }
+  },
+  "uuid" : "abdbbc95-f77c-4c99-b627-576efe9df001",
+  "persistent" : true,
+  "scenarioName" : "VoiceClientProcessing",
+  "requiredScenarioState" : "Started",
+  "insertionIndex" : 12
+}

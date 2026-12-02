@@ -1,0 +1,21 @@
+{
+  "id" : "08fe501a-1b2f-4209-904a-e31666540f9a",
+  "request" : {
+    "url" : "/api/tickets",
+    "method" : "POST"
+  },
+  "response" : {
+    "status" : 201,
+    "jsonBody" : {
+      "ticket_id" : 1001,
+      "status" : "created",
+      "message" : "��������� ������� �������"
+    },
+    "headers" : {
+      "Content-Type" : "application/json"
+    }
+  },
+  "uuid" : "08fe501a-1b2f-4209-904a-e31666540f9a",
+  "persistent" : true,
+  "insertionIndex" : 0
+}

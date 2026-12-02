@@ -1,0 +1,27 @@
+{
+  "id" : "9410c8da-74f7-49aa-92f1-01c77d6a5b19",
+  "request" : {
+    "url" : "/api/tickets",
+    "method" : "POST",
+    "bodyPatterns" : [ {
+      "matchesJsonPath" : {
+        "expression" : "$.subject",
+        "absent" : true
+      }
+    } ]
+  },
+  "response" : {
+    "status" : 400,
+    "jsonBody" : {
+      "error" : "VALIDATION_ERROR",
+      "message" : "subject is required"
+    },
+    "headers" : {
+      "Content-Type" : "application/json"
+    }
+  },
+  "uuid" : "9410c8da-74f7-49aa-92f1-01c77d6a5b19",
+  "persistent" : true,
+  "priority" : 2,
+  "insertionIndex" : 2
+}

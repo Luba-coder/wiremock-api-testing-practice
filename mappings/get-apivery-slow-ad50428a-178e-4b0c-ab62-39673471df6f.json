@@ -1,0 +1,17 @@
+{
+  "id" : "ad50428a-178e-4b0c-ab62-39673471df6f",
+  "request" : {
+    "url" : "/api/very-slow",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 200,
+    "jsonBody" : {
+      "status" : "success"
+    },
+    "fixedDelayMilliseconds" : 15000
+  },
+  "uuid" : "ad50428a-178e-4b0c-ab62-39673471df6f",
+  "persistent" : true,
+  "insertionIndex" : 7
+}

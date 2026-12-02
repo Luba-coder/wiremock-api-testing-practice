@@ -1,0 +1,18 @@
+{
+  "id" : "df98df87-fc87-45b8-b504-a985826e1ea9",
+  "request" : {
+    "url" : "/api/slow",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 200,
+    "jsonBody" : {
+      "status" : "success",
+      "message" : "Slow response"
+    },
+    "fixedDelayMilliseconds" : 5000
+  },
+  "uuid" : "df98df87-fc87-45b8-b504-a985826e1ea9",
+  "persistent" : true,
+  "insertionIndex" : 6
+}

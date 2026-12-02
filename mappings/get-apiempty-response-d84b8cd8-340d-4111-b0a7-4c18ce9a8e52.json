@@ -1,0 +1,14 @@
+{
+  "id" : "d84b8cd8-340d-4111-b0a7-4c18ce9a8e52",
+  "request" : {
+    "url" : "/api/empty-response",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 200,
+    "fault" : "EMPTY_RESPONSE"
+  },
+  "uuid" : "d84b8cd8-340d-4111-b0a7-4c18ce9a8e52",
+  "persistent" : true,
+  "insertionIndex" : 9
+}

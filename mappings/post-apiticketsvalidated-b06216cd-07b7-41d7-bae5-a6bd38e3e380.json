@@ -1,0 +1,27 @@
+{
+  "id" : "b06216cd-07b7-41d7-bae5-a6bd38e3e380",
+  "request" : {
+    "url" : "/api/tickets/validated",
+    "method" : "POST",
+    "bodyPatterns" : [ {
+      "matchesJsonPath" : {
+        "expression" : "$.subject",
+        "equalTo" : ""
+      }
+    } ]
+  },
+  "response" : {
+    "status" : 400,
+    "jsonBody" : {
+      "error" : "VALIDATION_ERROR",
+      "message" : "subject cannot be empty"
+    },
+    "headers" : {
+      "Content-Type" : "application/json"
+    }
+  },
+  "uuid" : "b06216cd-07b7-41d7-bae5-a6bd38e3e380",
+  "persistent" : true,
+  "priority" : 1,
+  "insertionIndex" : 5
+}
