@@ -128,7 +128,7 @@ wiremock-api-testing-practice/
 ### 1. Клонирование проекта
 
 ```bash
-git clone https://github.com/USERNAME/wiremock-api-testing-practice.git
+git clone https://github.com/Luba-coder/wiremock-api-testing-practice.git
 cd wiremock-api-testing-practice
 ```
 
